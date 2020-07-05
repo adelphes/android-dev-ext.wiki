@@ -55,7 +55,7 @@ In general, applications created and developed in Android Studio are compatible 
 ### Debugging Android applications
 The Android extension support debugging Android apps allowing developers to debug directly in VSCode, using breakpoints, stepping, watches and repl evaluation.  
 To setup debugging in VSCode:
-- From the Debug panel in VSCode, click *create a launch.json file*.
+- From the Run view in VSCode, click *create a launch.json file*.
 - Choose *Android* from the list of environments. A `.vscode/launch.json` file is pre-populated with configurations for android launch and android attach.
 - In the android launch configuration, validate the `appSrcRoot` and `apkFile` values:
   - `appSrcRoot` must point to the folder at the base of your app files. This folder typically contains `AndroidManifest.xml` as well as the `assets`, `res` and source folder. This value must be configured correctly in order for the debugger to locate source files used to build your app.

@@ -1,7 +1,7 @@
 ### Getting started
 
 Welcome to Android development with [VSCode](https://code.visualstudio.com/).  
-The Android extension allows you to edit, build and debug Android applications using VSCode.
+The Android extension allows you to edit, build and debug [Android](https://developer.android.com) applications using VSCode.
 
 ### Usage
 The Android extension supports developing applications coded in Java and Kotlin. If your application is coded in another language (like Dart or JS), this extension can be used to debug any Java setup code or Java interfaces that link between your application and the underlying Android framework.
